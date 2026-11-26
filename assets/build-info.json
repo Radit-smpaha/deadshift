@@ -2,9 +2,9 @@
   "game": "DEADSHIFT.exe",
   "bytes": 124129616,
   "sha256": "8edf61705a320597818f4f80650c0605e8900df794c40f1a096def88cb4cc063",
-  "download": "DEADSHIFT-win64.zip",
-  "downloadBytes": 47832332,
-  "downloadSha256": "dc3319453297dc2eedc0cfe0e370ae8d434c614b9c1b454712e4f15d8a637a66",
+  "download": "https://github.com/Radit-smpaha/deadshift/releases/latest/download/DEADSHIFT.exe",
+  "downloadBytes": 124129616,
+  "downloadSha256": "8edf61705a320597818f4f80650c0605e8900df794c40f1a096def88cb4cc063",
   "version": "1.0.0",
   "platform": "Windows 10/11 64-bit"
 }

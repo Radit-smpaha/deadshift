@@ -440,6 +440,9 @@
   .touch-only {
     display: inline;
   }
+  .sim__foot {
+    display: none;
+  }
   .weapon:hover .weapon__art img {
     transform: translateY(4px) rotate(-2deg);
   }

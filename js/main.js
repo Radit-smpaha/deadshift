@@ -651,7 +651,7 @@
     var link = event.target.closest ? event.target.closest("a[download]") : null;
     if (!link) return;
     var small = link.querySelector(".btn__text small");
-    showToast("TRANSMISSION STARTING", small ? small.textContent : "DEADSHIFT-win64.zip · 46 MB");
+    showToast("TRANSMISSION STARTING", small ? small.textContent : "DEADSHIFT.exe · 118 MB");
     if (window.DSAudio && window.DSAudio.isEnabled()) {
       window.DSAudio.sfx("radio_call", { volume: 0.22, rate: 0.98 });
     }
@@ -701,7 +701,7 @@
   var downloadLinks = document.querySelectorAll("[download]");
   downloadLinks.forEach(function (link) {
     link.addEventListener("auxclick", function (event) {
-      if (event.button === 1) showToast("TRANSMISSION STARTING", "DEADSHIFT-win64.zip · 46 MB");
+      if (event.button === 1) showToast("TRANSMISSION STARTING", "DEADSHIFT.exe · 118 MB");
     });
   });
 
